@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "88853990-f98f-4a86-8da6-8dea52a797d5",
-  "project_id": "de45e1b1-da52-4e27-a46a-73acc5b8bb34",
-  "url": "/__l5e/assets-v1/88853990-f98f-4a86-8da6-8dea52a797d5/akello-landscape.jpg",
-  "r2_key": "a/v1/de45e1b1-da52-4e27-a46a-73acc5b8bb34/88853990-f98f-4a86-8da6-8dea52a797d5/akello-landscape.jpg",
-  "original_filename": "akello-landscape.jpg",
-  "size": 709601,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-09T06:37:52Z"
+  "created_at": "2026-12-09T06:37:52Z",
+  "original_filename": "akello-landscape.jpg",
+  "project_id": "20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d",
+  "r2_key": "a/v1/20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d/88853990-f98f-4a86-8da6-8dea52a797d5/akello-landscape.jpg",
+  "size": 709601,
+  "url": "/__l5e/assets-v1/88853990-f98f-4a86-8da6-8dea52a797d5/akello-landscape.jpg",
+  "version": 1
 }

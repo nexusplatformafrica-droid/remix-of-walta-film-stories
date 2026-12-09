@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "c47ada76-0587-4eb7-92f5-65f3e4799b1f",
-  "project_id": "de45e1b1-da52-4e27-a46a-73acc5b8bb34",
-  "url": "/__l5e/assets-v1/c47ada76-0587-4eb7-92f5-65f3e4799b1f/hassan-docvillage-portrait.jpg",
-  "r2_key": "a/v1/de45e1b1-da52-4e27-a46a-73acc5b8bb34/c47ada76-0587-4eb7-92f5-65f3e4799b1f/hassan-docvillage-portrait.jpg",
-  "original_filename": "hassan-docvillage-portrait.jpg",
-  "size": 42395,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-09T06:37:52Z"
+  "created_at": "2026-12-09T06:37:52Z",
+  "original_filename": "hassan-docvillage-portrait.jpg",
+  "project_id": "20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d",
+  "r2_key": "a/v1/20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d/c47ada76-0587-4eb7-92f5-65f3e4799b1f/hassan-docvillage-portrait.jpg",
+  "size": 42395,
+  "url": "/__l5e/assets-v1/c47ada76-0587-4eb7-92f5-65f3e4799b1f/hassan-docvillage-portrait.jpg",
+  "version": 1
 }

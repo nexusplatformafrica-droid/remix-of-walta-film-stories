@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "ce00042c-344e-4a64-9046-5729e75b0dbf",
-  "project_id": "de45e1b1-da52-4e27-a46a-73acc5b8bb34",
-  "url": "/__l5e/assets-v1/ce00042c-344e-4a64-9046-5729e75b0dbf/last-taxi-mbu.jpg",
-  "r2_key": "a/v1/de45e1b1-da52-4e27-a46a-73acc5b8bb34/ce00042c-344e-4a64-9046-5729e75b0dbf/last-taxi-mbu.jpg",
-  "original_filename": "last-taxi-mbu.jpg",
-  "size": 48258,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-09T06:38:07Z"
+  "created_at": "2026-12-09T06:38:07Z",
+  "original_filename": "last-taxi-mbu.jpg",
+  "project_id": "20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d",
+  "r2_key": "a/v1/20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d/ce00042c-344e-4a64-9046-5729e75b0dbf/last-taxi-mbu.jpg",
+  "size": 48258,
+  "url": "/__l5e/assets-v1/ce00042c-344e-4a64-9046-5729e75b0dbf/last-taxi-mbu.jpg",
+  "version": 1
 }

@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "ac7534a0-e2d7-40e1-89c1-71979a9e499c",
-  "project_id": "de45e1b1-da52-4e27-a46a-73acc5b8bb34",
-  "url": "/__l5e/assets-v1/ac7534a0-e2d7-40e1-89c1-71979a9e499c/taff-vanguard.jpeg",
-  "r2_key": "a/v1/de45e1b1-da52-4e27-a46a-73acc5b8bb34/ac7534a0-e2d7-40e1-89c1-71979a9e499c/taff-vanguard.jpeg",
-  "original_filename": "taff-vanguard.jpeg",
-  "size": 150753,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-09T06:38:08Z"
+  "created_at": "2026-12-09T06:38:08Z",
+  "original_filename": "taff-vanguard.jpeg",
+  "project_id": "20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d",
+  "r2_key": "a/v1/20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d/ac7534a0-e2d7-40e1-89c1-71979a9e499c/taff-vanguard.jpeg",
+  "size": 150753,
+  "url": "/__l5e/assets-v1/ac7534a0-e2d7-40e1-89c1-71979a9e499c/taff-vanguard.jpeg",
+  "version": 1
 }

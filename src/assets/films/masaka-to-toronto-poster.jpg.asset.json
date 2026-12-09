@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "45101cc7-27e9-40e8-872e-d7c0286be34a",
-  "project_id": "de45e1b1-da52-4e27-a46a-73acc5b8bb34",
-  "url": "/__l5e/assets-v1/45101cc7-27e9-40e8-872e-d7c0286be34a/masaka-to-toronto-poster.jpg",
-  "r2_key": "a/v1/de45e1b1-da52-4e27-a46a-73acc5b8bb34/45101cc7-27e9-40e8-872e-d7c0286be34a/masaka-to-toronto-poster.jpg",
-  "original_filename": "masaka-to-toronto-poster.jpg",
-  "size": 119559,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-09T06:38:03Z"
+  "created_at": "2026-12-09T06:38:03Z",
+  "original_filename": "masaka-to-toronto-poster.jpg",
+  "project_id": "20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d",
+  "r2_key": "a/v1/20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d/45101cc7-27e9-40e8-872e-d7c0286be34a/masaka-to-toronto-poster.jpg",
+  "size": 119559,
+  "url": "/__l5e/assets-v1/45101cc7-27e9-40e8-872e-d7c0286be34a/masaka-to-toronto-poster.jpg",
+  "version": 1
 }

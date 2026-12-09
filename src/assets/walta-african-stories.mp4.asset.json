@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "910679a1-5dc1-49b0-9ad4-5038eb8077d6",
-  "project_id": "de45e1b1-da52-4e27-a46a-73acc5b8bb34",
-  "url": "/__l5e/assets-v1/910679a1-5dc1-49b0-9ad4-5038eb8077d6/walta-african-stories.mp4",
-  "r2_key": "a/v1/de45e1b1-da52-4e27-a46a-73acc5b8bb34/910679a1-5dc1-49b0-9ad4-5038eb8077d6/walta-african-stories.mp4",
-  "original_filename": "walta-african-stories.mp4",
-  "size": 6803661,
   "content_type": "video/mp4",
-  "created_at": "2026-12-09T06:37:58Z"
+  "created_at": "2026-12-09T06:37:58Z",
+  "original_filename": "walta-african-stories.mp4",
+  "project_id": "20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d",
+  "r2_key": "a/v1/20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d/910679a1-5dc1-49b0-9ad4-5038eb8077d6/walta-african-stories.mp4",
+  "size": 6803661,
+  "url": "/__l5e/assets-v1/910679a1-5dc1-49b0-9ad4-5038eb8077d6/walta-african-stories.mp4",
+  "version": 1
 }

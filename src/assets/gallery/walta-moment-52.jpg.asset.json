@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "df0addd4-39b7-4918-a2bc-27ac4f9739ff",
-  "project_id": "de45e1b1-da52-4e27-a46a-73acc5b8bb34",
-  "url": "/__l5e/assets-v1/df0addd4-39b7-4918-a2bc-27ac4f9739ff/walta-moment-52.jpg",
-  "r2_key": "a/v1/de45e1b1-da52-4e27-a46a-73acc5b8bb34/df0addd4-39b7-4918-a2bc-27ac4f9739ff/walta-moment-52.jpg",
-  "original_filename": "walta-moment-52.jpg",
-  "size": 72863,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-09T09:07:03Z"
+  "created_at": "2026-12-09T09:07:03Z",
+  "original_filename": "walta-moment-52.jpg",
+  "project_id": "20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d",
+  "r2_key": "a/v1/20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d/df0addd4-39b7-4918-a2bc-27ac4f9739ff/walta-moment-52.jpg",
+  "size": 72863,
+  "url": "/__l5e/assets-v1/df0addd4-39b7-4918-a2bc-27ac4f9739ff/walta-moment-52.jpg",
+  "version": 1
 }

@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "f7ea8ea7-041a-4425-b6de-defea2c33ddc",
-  "project_id": "de45e1b1-da52-4e27-a46a-73acc5b8bb34",
-  "url": "/__l5e/assets-v1/f7ea8ea7-041a-4425-b6de-defea2c33ddc/bibi-mtoto-landscape.jpg",
-  "r2_key": "a/v1/de45e1b1-da52-4e27-a46a-73acc5b8bb34/f7ea8ea7-041a-4425-b6de-defea2c33ddc/bibi-mtoto-landscape.jpg",
-  "original_filename": "bibi-mtoto-landscape.jpg",
-  "size": 829896,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-09T06:37:53Z"
+  "created_at": "2026-12-09T06:37:53Z",
+  "original_filename": "bibi-mtoto-landscape.jpg",
+  "project_id": "20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d",
+  "r2_key": "a/v1/20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d/f7ea8ea7-041a-4425-b6de-defea2c33ddc/bibi-mtoto-landscape.jpg",
+  "size": 829896,
+  "url": "/__l5e/assets-v1/f7ea8ea7-041a-4425-b6de-defea2c33ddc/bibi-mtoto-landscape.jpg",
+  "version": 1
 }

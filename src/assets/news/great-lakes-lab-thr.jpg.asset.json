@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "87d25d62-e619-4c21-9389-cf9c06b21397",
-  "project_id": "de45e1b1-da52-4e27-a46a-73acc5b8bb34",
-  "url": "/__l5e/assets-v1/87d25d62-e619-4c21-9389-cf9c06b21397/great-lakes-lab-thr.jpg",
-  "r2_key": "a/v1/de45e1b1-da52-4e27-a46a-73acc5b8bb34/87d25d62-e619-4c21-9389-cf9c06b21397/great-lakes-lab-thr.jpg",
-  "original_filename": "great-lakes-lab-thr.jpg",
-  "size": 449155,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-09T06:38:04Z"
+  "created_at": "2026-12-09T06:38:04Z",
+  "original_filename": "great-lakes-lab-thr.jpg",
+  "project_id": "20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d",
+  "r2_key": "a/v1/20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d/87d25d62-e619-4c21-9389-cf9c06b21397/great-lakes-lab-thr.jpg",
+  "size": 449155,
+  "url": "/__l5e/assets-v1/87d25d62-e619-4c21-9389-cf9c06b21397/great-lakes-lab-thr.jpg",
+  "version": 1
 }

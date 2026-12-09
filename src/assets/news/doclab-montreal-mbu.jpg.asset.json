@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "72c68ad8-bb51-4f10-9225-0b5f6176d73b",
-  "project_id": "de45e1b1-da52-4e27-a46a-73acc5b8bb34",
-  "url": "/__l5e/assets-v1/72c68ad8-bb51-4f10-9225-0b5f6176d73b/doclab-montreal-mbu.jpg",
-  "r2_key": "a/v1/de45e1b1-da52-4e27-a46a-73acc5b8bb34/72c68ad8-bb51-4f10-9225-0b5f6176d73b/doclab-montreal-mbu.jpg",
-  "original_filename": "doclab-montreal-mbu.jpg",
-  "size": 73164,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-09T06:48:29Z"
+  "created_at": "2026-12-09T06:48:29Z",
+  "original_filename": "doclab-montreal-mbu.jpg",
+  "project_id": "20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d",
+  "r2_key": "a/v1/20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d/72c68ad8-bb51-4f10-9225-0b5f6176d73b/doclab-montreal-mbu.jpg",
+  "size": 73164,
+  "url": "/__l5e/assets-v1/72c68ad8-bb51-4f10-9225-0b5f6176d73b/doclab-montreal-mbu.jpg",
+  "version": 1
 }
