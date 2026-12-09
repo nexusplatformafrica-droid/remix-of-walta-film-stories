@@ -2,6 +2,7 @@ import "./lib/error-capture";
 
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
+import { assetProxyTarget } from "./lib/asset-proxy";
 
 type ServerEntry = {
   fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
@@ -49,6 +50,14 @@ function isH3SwallowedErrorBody(body: string): boolean {
 // twice and renders garbled.
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
+    const assetOrigin = (env as Record<string, unknown> | undefined)?.["ASSET_ORIGIN"];
+    const target = assetProxyTarget(request.url, typeof assetOrigin === "string" && assetOrigin ? assetOrigin : undefined);
+    if (target && (request.method === "GET" || request.method === "HEAD")) {
+      const upstream = await fetch(target, { method: request.method });
+      const headers = new Headers(upstream.headers);
+      headers.set("cache-control", "public, max-age=31536000, immutable");
+      return new Response(upstream.body, { status: upstream.status, headers });
+    }
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);

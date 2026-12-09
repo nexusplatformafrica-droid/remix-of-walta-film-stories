@@ -19,6 +19,8 @@ import "../styles/classic.css";
 import { SiteHeader } from "@/components/portfolio/SiteHeader";
 import { DonateButton } from "@/components/portfolio/DonateDialog";
 import { SiteFooter } from "@/components/portfolio/SiteFooter";
+import { SiteContentProvider } from "@/components/site-content/SiteContentProvider";
+import { Toaster } from "@/components/ui/sonner";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
@@ -155,12 +157,17 @@ function RootShell({ children }: { children: ReactNode }) {
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
   const matches = useImportedMatches();
-  const isHome = matches.at(-1)?.pathname === "/";
+  const pathname = matches.at(-1)?.pathname ?? "";
+  const isHome = pathname === "/";
+  const isAdmin = pathname === "/admin" || pathname.startsWith("/admin/");
 
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      {isHome ? <><DonateButton className="home-donate" /><Outlet /></> : <div className="bio-page portfolio-page"><SiteHeader /><Outlet /><SiteFooter /></div>}
+      <SiteContentProvider>
+        {isAdmin ? <Outlet /> : isHome ? <><DonateButton className="home-donate" /><Outlet /></> : <div className="bio-page portfolio-page"><SiteHeader /><Outlet /><SiteFooter /></div>}
+        <Toaster />
+      </SiteContentProvider>
     </QueryClientProvider>
   );
 }

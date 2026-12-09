@@ -3,12 +3,10 @@
   "framework": "tanstack-start",
   "buildCommand": "bun run build",
   "installCommand": "bun install",
+  "rewrites": [
+    { "source": "/__l5e/assets-v1/:path*", "destination": "https://id-preview--20cb0bd1-3f8c-486b-a3b5-f38a36cb4a8d.lovable.app/__l5e/assets-v1/:path*" }
+  ],
   "headers": [
-    {
-      "source": "/__l5e/assets-v1/(.*)",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
-      ]
-    }
+    { "source": "/__l5e/assets-v1/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
   ]
 }
